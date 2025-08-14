@@ -1,0 +1,13 @@
+.bola{
+    position: relative;
+    width: 100px;
+    height: 100px ;
+    background-color: royalblue;
+    border-radius: 50%;
+    animation: bola 2s infinite;
+    
+    img{
+        width: 50px;
+
+    }
+}
