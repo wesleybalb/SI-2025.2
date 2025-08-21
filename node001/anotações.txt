@@ -1,0 +1,9 @@
+https://nodejs.org/pt/download
+
+#instalando pacotes
+
+-> instala o package.json (-y pula etapas coloca todas as opções default)
+npm init -y 
+
+
+
